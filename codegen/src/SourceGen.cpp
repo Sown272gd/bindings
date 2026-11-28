@@ -2,6 +2,7 @@
 
 namespace { namespace format_strings {
 	constexpr char const* source_start = R"GEN(
+#include <Geode/fmod/fmod.hpp>
 #include <stdexcept>
 #include <Geode/utils/addresser.hpp>
 #include <Geode/modify/Traits.hpp>
