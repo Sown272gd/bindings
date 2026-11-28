@@ -1,5 +1,5 @@
-[[link(android)]]
-class AccountHelpLayer : GJDropDownLayer, GJAccountDelegate, FLAlertLayerProtocol {
+[[link(android), depends(EffectManagerState), depends(DynamicMoveCalculation), depends(PulseEffectAction), depends(TouchToggleAction), depends(CollisionTriggerAction), depends(ToggleTriggerAction), depends(SpawnTriggerAction), depends(GroupCommandObject2), depends(OpacityEffectAction), depends(CountTriggerAction), depends(TimerItem), depends(TimerTriggerAction)]]
+class GJEffectManager : cocos2d::CCNode {
     AccountHelpLayer() = inline;
     ~AccountHelpLayer() = win inline, imac 0xcdfc0, m1 0xb54d4, ios 0x166ed0;
 
